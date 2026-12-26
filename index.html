@@ -57,7 +57,33 @@
     @media print{.topbar{display:none!important}.hero{padding:20px 0}.hero-grid{grid-template-columns:1fr .3fr}.profile-card{max-width:125px}.section{padding:16px 0}.role{break-inside:avoid}.credential{border:0;padding:0;background:transparent}.contact{padding:20px 0}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
     .format-note a{text-decoration:underline;text-underline-offset:3px}@media(min-width:901px){.nav-download{display:inline-flex;align-items:center;justify-content:center}}
-  </style>
+  
+/* Public technical case study; no account data, restricted code or performance claims. */
+.technical-case{margin:0 0 28px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}
+.case-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;padding:28px;background:var(--forest);color:#fff;align-items:start}
+.case-kicker{display:block;margin:0 0 12px;color:#e3c392;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}
+.case-hero h3{font-family:var(--sans);font-weight:800;font-size:clamp(1.65rem,3.2vw,2.5rem);letter-spacing:-.04em;line-height:1.15;max-width:24ch}
+.case-hero p{color:#dbe6df;margin:13px 0 0;font-size:.94rem;line-height:1.6;max-width:60ch}
+.case-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.case-tags span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 11px;border-radius:999px;font-size:.71rem;font-weight:750}
+.case-flow{display:grid;gap:7px;align-self:center;padding:16px;border:1px solid rgba(255,255,255,.21);border-radius:12px;background:rgba(255,255,255,.04)}
+.case-flow small{color:#c9d9ce;text-transform:uppercase;letter-spacing:.1em;font-size:.62rem;font-weight:800}
+.case-flow div{display:flex;align-items:center;gap:11px;border:1px solid rgba(255,255,255,.14);border-radius:7px;padding:9px 12px;background:#223e32;font-size:.77rem;font-weight:700}
+.case-flow b{color:#e3c392;min-width:26px;font-size:.72rem}
+.case-body{padding:25px 28px 26px}
+.case-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0}
+.case-points>div{border-left:2px solid #c1d3c4;padding-left:12px;min-width:0}
+.case-points dt{font-weight:800;font-size:.82rem;color:var(--forest);margin:0 0 7px}
+.case-points dd{margin:0;font-size:.82rem;color:var(--muted);line-height:1.6}
+.case-proof{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.case-proof summary{color:var(--forest);font-weight:800;font-size:.87rem;cursor:pointer;min-height:28px}
+.case-proof ul{padding-left:20px;margin:10px 0;color:var(--muted);font-size:.81rem;line-height:1.65}
+.case-proof li+li{margin-top:6px}
+.case-footnote{margin:15px 0 0;font-size:.73rem;color:var(--muted);line-height:1.6}
+@media(max-width:760px){.case-hero{grid-template-columns:1fr;padding:22px;gap:20px}.case-body{padding:22px}.case-points{grid-template-columns:1fr;gap:16px}.case-flow{grid-template-columns:1fr 1fr;gap:7px;padding:12px}.case-flow small{grid-column:1/-1}.case-flow div{font-size:.73rem;padding:8px}.case-hero h3{font-size:1.75rem}}
+@media(max-width:350px){.case-flow{grid-template-columns:1fr}.case-hero,.case-body{padding:18px}}
+@media print{.case-hero{background:#fff;color:#111}.case-hero p,.case-kicker,.case-tags span,.case-flow small,.case-flow div,.case-flow b{color:#111}.case-flow div{background:#fff;border-color:#ccc}.case-tags span{border-color:#ccc}.technical-case{break-inside:avoid}}
+
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -142,6 +168,43 @@
   <section class="section projects" id="proyectos">
     <div class="container">
       <div class="section-head"><span class="label">04 · <span data-es>Proyectos</span><span data-en>Projects</span></span><div><h2 data-es>Proyectos seleccionados</h2><h2 data-en>Selected projects</h2></div></div>
+      
+      <article class="technical-case" aria-labelledby="nasdaq-case-title">
+        <div class="case-hero">
+          <div>
+            <span class="case-kicker" data-es>Portafolio técnico · Investigación de mercados</span>
+            <span class="case-kicker" data-en>Technical portfolio · Market research</span>
+            <h3 id="nasdaq-case-title">Nasdaq Research Terminal</h3>
+            <p data-es>Proyecto personal de investigación cuantitativa: integra el seguimiento del Nasdaq-100, un radar de oportunidades y un laboratorio para evaluar estrategias de inversión bajo condiciones simuladas.</p>
+            <p data-en>Personal quantitative research project combining Nasdaq-100 monitoring, an opportunity scanner, and a laboratory for evaluating investment strategies under simulated conditions.</p>
+            <div class="case-tags" aria-label="Tecnologías y áreas">
+              <span>Python</span><span>Market data APIs</span><span>Backtesting</span><span>Risk analytics</span><span>JavaScript</span>
+            </div>
+          </div>
+          <div class="case-flow">
+            <small data-es>Flujo de investigación</small><small data-en>Research workflow</small>
+            <div><b>01</b><span data-es>Datos y validación</span><span data-en>Data &amp; validation</span></div>
+            <div><b>02</b><span data-es>Señales cuantitativas</span><span data-en>Quant signals</span></div>
+            <div><b>03</b><span data-es>Simulación y riesgo</span><span data-en>Simulation &amp; risk</span></div>
+            <div><b>04</b><span data-es>Métricas vs. QQQ</span><span data-en>Metrics vs. QQQ</span></div>
+          </div>
+        </div>
+        <div class="case-body">
+          <dl class="case-points">
+            <div><dt data-es>Problema</dt><dt data-en>Problem</dt><dd data-es>Comparar acciones y estrategias de manera consistente, evitando que una señal de mercado se confunda con evidencia de rendimiento.</dd><dd data-en>Compare stocks and strategies consistently, without mistaking a market signal for evidence of performance.</dd></div>
+            <div><dt data-es>Solución implementada</dt><dt data-en>Implemented solution</dt><dd data-es>Radar de solo lectura en horizontes intradía y diario; backtesting de momentum, reversión a la media y régimen de mercado; simulación de cartera con costes y deslizamiento.</dd><dd data-en>Read-only intraday and daily scanner; momentum, mean-reversion and market-regime backtests; portfolio simulation with transaction costs and slippage.</dd></div>
+            <div><dt data-es>Evaluación de desempeño</dt><dt data-en>Performance evaluation</dt><dd data-es>Comparación frente a QQQ, retorno, volatilidad, Sharpe, drawdown máximo, exposición y rotación. Los experimentos conservan configuración y datos para reproducirlos.</dd><dd data-en>QQQ comparison, returns, volatility, Sharpe ratio, maximum drawdown, exposure and turnover. Experiments retain configuration and data for reproducibility.</dd></div>
+          </dl>
+          <details class="case-proof">
+            <summary><span data-es>Ver decisiones técnicas y controles del modelo</span><span data-en>View technical decisions and model controls</span></summary>
+            <ul data-es><li>Las señales se generan con velas cerradas y las ejecuciones del backtest se simulan en aperturas posteriores, para evitar el uso de información futura.</li><li>El radar identifica datos insuficientes, barras desactualizadas y sesiones cerradas; dispone de pruebas automatizadas para esos escenarios e indicadores.</li><li>El motor distingue señales, ejecuciones, posiciones abiertas y resultados realizados; incorpora costes y aplica límites de exposición a la cartera simulada.</li><li>Los resultados se interpretan con cautela: los históricos de composición no garantizan un universo histórico libre de sesgo de supervivencia.</li></ul>
+            <ul data-en><li>Signals use completed bars and backtest executions are simulated at subsequent opens to avoid using future information.</li><li>The scanner identifies insufficient data, stale bars and closed sessions; automated test cases cover these scenarios and indicators.</li><li>The engine distinguishes signals, fills, open positions and realized results; it incorporates costs and applies exposure limits to simulated portfolios.</li><li>Results require caution: available constituent history does not guarantee a survivorship-bias-free historical universe.</li></ul>
+          </details>
+          <p class="case-footnote" data-es>Caso de investigación personal. No representa rentabilidad auditada ni una recomendación de inversión. El radar no envía órdenes; las pruebas y el laboratorio son de simulación. No se muestran datos de cuentas, código privado ni resultados sin verificar.</p>
+          <p class="case-footnote" data-en>Personal research case study. It does not represent audited returns or investment advice. The scanner does not place orders; tests and the laboratory use simulation. No account data, private code or unverified results are shown.</p>
+        </div>
+      </article>
+
       <div class="project-grid">
         <article class="project"><h3>Cristetto</h3><p data-es>Ecosistema que construye marcas, productos y tecnología alrededor del café y la hospitalidad. Integra Café Cristetto, Rist, Club Cristetto y Cris AI.</p><p data-en>An ecosystem building brands, products, and technology around coffee and hospitality. It brings together Café Cristetto, Rist, Club Cristetto, and Cris AI.</p><a href="https://cristetto.com/" target="_blank" rel="noreferrer">cristetto.com ↗</a></article>
         <article class="project"><h3>Finanzas con Esco</h3><p data-es>Educación y acompañamiento alrededor de protección patrimonial, inversión y toma de decisiones financieras.</p><p data-en>Education and guidance around wealth protection, investing, and financial decision-making.</p><a href="https://www.instagram.com/finanzasconesco/" target="_blank" rel="noreferrer">Instagram ↗</a></article>
